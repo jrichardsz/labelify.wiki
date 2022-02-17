@@ -1,0 +1,7 @@
+```
+export LABELIFY_DATABASE_HOST="10.20.30.40"
+export LABELIFY_DATABASE_USER=jane
+export LABELIFY_DATABASE_PASSWORD=changeme
+export LABELIFY_DATABASE_NAME=nodeboot
+export TOKEN_SECRET=changeme
+```
