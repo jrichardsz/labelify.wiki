@@ -25,10 +25,19 @@ docker run -d \
 
 # Option 3: Build and run your own image
 
-- Just clone the repository and execute:
+- Docker build
 
-```sh
-docker build --rm -t labelify:1.0.0 .
 ```
-- Run you local image exact as **# Option 2** step but instead `jrichardsz/labelify:1.0.0` use `labelify:1.0.0`
+docker build -t labelify .
+```
 
+- Docker run
+
+```
+docker run --name configurator -it --rm -p 8080:2708 \
+-e LABELIFY_DATABASE_HOST=localhost \
+-e LABELIFY_DATABASE_USER=root \
+-e LABELIFY_DATABASE_PASSWORD=secret \
+-e LABELIFY_DATABASE_NAME=labelify \
+-e TOKEN_SECRET=changeme labelify
+```
