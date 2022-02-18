@@ -6,7 +6,7 @@ docker-compose up -d
 
 # Option 2:  Run public image
 
-- Step 0: Does not forgot the [database inicialization](https://github.com/software-architect-tools/configurator/wiki/Database-initialization) before the startup of application
+- Step 0: Does not forgot the [database inicialization](https://github.com/jrichardsz/labelify/blob/master/src/main/resources/db-init.sql) before the startup of application
 
 - Step 1: Using your own database configuration, execute:
 
