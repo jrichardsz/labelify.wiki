@@ -1,6 +1,8 @@
 # Option 1:  Quickly launch  with Docker compose
 
-[coming soon](#)
+```
+docker-compose up -d
+```
 
 # Option 2:  Run public image
 
