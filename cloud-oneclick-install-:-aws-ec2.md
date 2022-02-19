@@ -19,3 +19,14 @@ Here the individual gists:
 
 - https://gist.github.com/jrichardsz/cf8fcec5f652a0cca432120c15d8595f#file-docker_docker_compose_oneclick_install-sh
 - https://gist.github.com/jrichardsz/521c96b6f9880f6d3ab7bca22c44a231#file-one_click_install-sh
+
+## manually steps
+
+- start the c2 instance creation: ubuntu 18, t2-micro, etc
+- in the **Step 3: Configure Instance Details** paste the previous script
+  ![image](https://user-images.githubusercontent.com/3322836/154804923-a7f78d80-80a2-4d47-aead-03d4fdfcb1ab.png)
+- then next next and wait until the linux is ready
+- open the 80 port : https://stackoverflow.com/a/10454688/3957754
+- that's all, open the web using the Public IPv4 DNS. Something like this:
+  - http://ec2-aaa-bbb-ccc.compute-1.amazonaws.com 
+- note the **http://** instead **https://**
